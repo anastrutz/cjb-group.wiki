@@ -5,6 +5,10 @@ To remember her, we'll pray the rosary for 9 days (a Novena). Prayers will start
 * On Saturday and Sunday the time is TBD, but will likely be earlier in the day.
 * Any changes to the schedule will be reflected on this web page.
 
+Anyone is welcome, please share this event with anyone interested. 
+
+## Where?
+
 Ana Strutz will host a Google meet for anyone who can meet virtually. 
 Please see the class text threads for the Google link, or contact Ana directly.
 
@@ -12,7 +16,7 @@ Anyone is welcome to host an in-person group, we just ask that you include a way
 
 There is **no need to RSVP** or need to attend all 9 days, whatever your schedule allows is perfect and appreciated. 
 
-**Important**
+## Important
 
 This is not a school sponsored event and your presence will be appreciated but by no means mandatory. Please extend your prayers to her family during this difficult time.
 
