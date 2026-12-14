@@ -3,6 +3,7 @@ We’re deeply saddened by the passing of Jessica Kahr, she was a friend and an 
 To remember her, we'll pray the rosary for 9 days (a Novena). Prayers will start today (Dec. 14) and will end on Dec. 22. 
 * Monday - Friday we’ll meet at 7 pm
 * On Saturday and Sunday the time is TBD, but will likely be earlier in the day.
+* Any changes to the schedule will be reflected on this web page.
 
 Ana Strutz will host a Google meet for anyone who can meet virtually. 
 Please see the class text threads for the Google link, or contact Ana directly.
