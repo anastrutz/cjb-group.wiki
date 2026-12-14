@@ -4,7 +4,7 @@ To remember her, we'll pray the rosary for 9 days (a Novena). Prayers will start
 * Monday - Friday we’ll meet at 7 pm
 * On Saturday and Sunday the time is TBD, but will likely be earlier in the day.
 
-Ana Strutz will hosting a Google meet for anyone who can meet virtually. 
+Ana Strutz will host a Google meet for anyone who can meet virtually. 
 Please see the class text threads for the Google link, or contact Ana directly.
 
 Anyone is welcome to host an in-person group, we just ask that you include a way to dial all the virtual participants in so that we can remain as 1 group. 
