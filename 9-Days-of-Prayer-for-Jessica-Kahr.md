@@ -1,5 +1,3 @@
-# 9 Days of Prayer for Jessica Kahr
-
 We’re deeply saddened by the passing of Jessica Kahr, she was a friend and an all-around wonderful person who will be deeply missed. 
 
 To remember her, we'll pray the rosary for 9 days (a Novena). Prayers will start today (Dec. 14) and will end on Dec. 22. 
