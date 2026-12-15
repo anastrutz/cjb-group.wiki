@@ -35,3 +35,7 @@ This is not a school sponsored event and your presence will be appreciated but b
 | Tue, Dec. 22 | 7 PM | _(open)_ |
 
 _If you would like to be the prayer leader for any of these days please contact Ana to have your name added._
+
+## Guide to the Novena
+
+https://dioceseofraleigh.org/sites/default/files/inline-files/English-Rosary-for-deceased.pdf
