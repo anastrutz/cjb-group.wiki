@@ -25,7 +25,7 @@ This is not a school sponsored event and your presence will be appreciated but b
 | Date | Time | Prayer leader |
 | :--------- | :-------- | :------ |
 | Mon, Dec. 14 | 7 PM | Ana Strutz |
-| Tue, Dec. 15 | 7 PM | _(open)_ |
+| Tue, Dec. 15 | 7 PM | Erin Christie |
 | Wed, Dec. 16 | 7 PM | _(open)_ |
 | Thu, Dec. 17 | 7 PM | _(open)_ |
 | Fri, Dec. 18 | 7 PM | _(open)_ |
