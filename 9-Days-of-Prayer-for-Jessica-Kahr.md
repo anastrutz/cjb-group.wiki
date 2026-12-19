@@ -26,10 +26,10 @@ This is not a school sponsored event and your presence will be appreciated but b
 | :--------- | :-------- | :------ |
 | Mon, Dec. 14 | 7 PM | Ana Strutz |
 | Tue, Dec. 15 | 7 PM | Erin Christie |
-| Wed, Dec. 16 | 7 PM | _(open)_ |
-| Thu, Dec. 17 | 7 PM | _(open)_ |
-| Fri, Dec. 18 | 7 PM | _(open)_ |
-| Sat, Dec. 19 | TBD | _(open)_ |
+| Wed, Dec. 16 | 7 PM | Ana Strutz |
+| Thu, Dec. 17 | 7 PM | Erin Christie |
+| Fri, Dec. 18 | 7 PM | Ana Strutz |
+| Sat, Dec. 19 | 9 AM | _(open)_ |
 | Sun, Dec. 20 | TBD | _(open)_ |
 | Mon, Dec. 21 | 7 PM | _(open)_ |
 | Tue, Dec. 22 | 7 PM | _(open)_ |
